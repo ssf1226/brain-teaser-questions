@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "f005dbd6995adcec105397e54c1e2fc416904d5e59cafdf057835477fc08c11b",
+  "version": "037b6c478d6613972778b2f6465b1d1a67c35387fb9a9749d7de8ed5ac6b5c08",
   "questions": [
     {
       "id": "q_animal_004",
@@ -31,7 +31,7 @@
       "hint": "注意小猫跑的方向。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1175"
       ],
@@ -79,7 +79,7 @@
       "hint": "先想想它是什么材料做的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_534",
         "q_animal_1032",
@@ -113,10 +113,10 @@
       "id": "q_life_007",
       "ageGroup": "3-5",
       "category": "life",
-      "question": "小红在教室里听课，妈妈也在同一间教室，却不是学生。妈妈在做什么？",
-      "answer": "妈妈是正在上课的老师",
-      "explanation": "教室里除了学生，还有老师。",
-      "hint": "站在讲台前的通常是谁？",
+      "question": "小红在教室听课，妈妈也在教室里。全班同学都在听妈妈说话，她可能在做什么？",
+      "answer": "妈妈可能正在给全班上课",
+      "explanation": "小红的妈妈也可以是老师，上课时母女俩自然会在同一间教室。",
+      "hint": "想想谁常站在讲台上。",
       "difficulty": 1,
       "reading": "家长陪读",
       "status": "active",
@@ -126,7 +126,8 @@
       ],
       "legacyQuestions": [
         "小红与妈妈都在同一个班里上课，为什么？",
-        "小红与妈妈都在同一个班里上课为什么？"
+        "小红与妈妈都在同一个班里上课为什么？",
+        "小红在教室里听课，妈妈也在同一间教室，却不是学生。妈妈在做什么？"
       ]
     },
     {
@@ -254,7 +255,7 @@
       "hint": "试着换一个同音字。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_597",
         "q_food_581",
@@ -360,7 +361,7 @@
       "hint": "他们说的是不是同一组人？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -474,7 +475,7 @@
       "hint": "这个帽是配给谁用的？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_700",
         "q_life_610",
@@ -535,7 +536,7 @@
       "hint": "还有谁可以给它一点力？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -803,7 +804,7 @@
       "hint": "先看这个词用在什么句子里。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1004",
         "q_food_1037"
@@ -822,7 +823,7 @@
       "hint": "同一个字可以有不同意思。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1003",
         "q_food_1036"
@@ -917,7 +918,7 @@
       "hint": "把它们画出来看一看。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_853",
         "q_word_747",
@@ -1243,7 +1244,7 @@
       "hint": "这个嘴是做什么用的？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_925",
         "q_life_1095",
@@ -1471,7 +1472,7 @@
       "hint": "不要去比较人物经历。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1126",
         "q_word_1091",
@@ -1548,7 +1549,7 @@
       "hint": "同一种动物也会长大。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1068"
       ],
@@ -1910,7 +1911,7 @@
       "hint": "留意被数的对象。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -2213,7 +2214,7 @@
       "hint": "去动画片里找。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1243"
       ],
@@ -2251,7 +2252,7 @@
       "hint": "词语说的是食物，还是心情？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1014",
         "q_food_1047"
@@ -2689,7 +2690,7 @@
       "hint": "名字不能说明身份。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_1149"
       ],
@@ -2778,7 +2779,7 @@
       "hint": "先把找人的小朋友分出来。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_707",
         "q_number_1204",
@@ -2917,7 +2918,7 @@
       "hint": "把三个字连起来读。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1247",
         "q_animal_1324"
@@ -2938,7 +2939,7 @@
       "hint": "把速度和名字放在一起读。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "有只公鹿在路上越跑越快，最后变成了什么？"
@@ -3020,7 +3021,7 @@
       "hint": "听一听名字的第一个字。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1137"
       ],
@@ -3039,7 +3040,7 @@
       "hint": "把成语的后两个字连起来。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1008",
         "q_food_1041",
@@ -3062,7 +3063,7 @@
       "hint": "一个字可能有两种意思。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1149",
         "q_food_1150"
@@ -3126,7 +3127,7 @@
       "hint": "看整个词表达什么。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1017",
         "q_food_1050"
@@ -3314,7 +3315,7 @@
       "hint": "答案可以怎样表达？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "哪种考试不用笔？"
@@ -3330,7 +3331,7 @@
       "hint": "别把名字当成年龄。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1233"
       ],
@@ -3590,7 +3591,7 @@
       "hint": "不要先替它想人类的感谢词。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1247",
         "q_logic_1274"
@@ -3630,7 +3631,7 @@
       "hint": "先确定“两个”修饰谁。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1184",
         "q_logic_1183",
@@ -3755,7 +3756,7 @@
       "hint": "不是在说真的吃牛。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_418",
         "q_word_752",
@@ -3781,7 +3782,7 @@
       "hint": "把山当作汉字。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_nature_1040",
         "q_word_749",
@@ -3802,7 +3803,7 @@
       "hint": "不要比较真实物品的大小。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_414",
         "q_word_763",
@@ -3852,7 +3853,7 @@
       "hint": "想想两个字的左右位置。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_409",
         "q_word_758",
@@ -3873,7 +3874,7 @@
       "hint": "把夜晚换成一个汉字。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_412",
         "q_word_761",
@@ -3894,7 +3895,7 @@
       "hint": "别把十口当成十张嘴。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "十张口，一颗心，打一字。"
@@ -3910,7 +3911,7 @@
       "hint": "不是计算有几个人。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1075"
       ],
@@ -3929,7 +3930,7 @@
       "hint": "手可以做什么动作？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "手提着包，打一字？"
@@ -3945,7 +3946,7 @@
       "hint": "不要把山当成风景。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "一个人住在山旁边，打一字？"
@@ -3977,7 +3978,7 @@
       "hint": "比较最后一个字的读音。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1296",
         "q_animal_1323"
@@ -4062,7 +4063,7 @@
       "hint": "听读音，不要研究材料。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1192"
       ],
@@ -4193,7 +4194,7 @@
       "hint": "把词语放在做事的语境里。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么鼓不能敲？"
@@ -4247,7 +4248,7 @@
       "hint": "留意最后一个字。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1146"
       ],
@@ -4285,7 +4286,7 @@
       "hint": "每个词都代表字的一部分。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_753",
         "q_word_1026"
@@ -4326,7 +4327,7 @@
       "hint": "把描述拆成左右两部分。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_417",
         "q_word_766",
@@ -4347,7 +4348,7 @@
       "hint": "不要把王和白当成人名。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_767",
         "q_word_1042",
@@ -4368,7 +4369,7 @@
       "hint": "试着把两个字叠起来。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_776",
         "q_word_1051"
@@ -4387,7 +4388,7 @@
       "hint": "把门和心当作部件。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_430",
         "q_word_777",
@@ -4410,7 +4411,7 @@
       "hint": "太阳可以用哪个字表示？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_779",
         "q_word_1054"
@@ -4471,7 +4472,7 @@
       "hint": "两个字都取左半边。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_793",
         "q_word_1063"
@@ -4509,7 +4510,7 @@
       "hint": "左右部件需要重新配对。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_795",
         "q_word_918"
@@ -4528,7 +4529,7 @@
       "hint": "不是问一个人的志向。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_449",
         "q_word_796",
@@ -4549,7 +4550,7 @@
       "hint": "看清己和已的区别。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "记一半，忘一半，打一字？"
@@ -4565,7 +4566,7 @@
       "hint": "不是计算有几个人。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "一人一张口，口下长只手，打一字？"
@@ -4581,7 +4582,7 @@
       "hint": "按上下顺序拼字。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "土上有竹林，土下一寸金，打一字？"
@@ -4597,7 +4598,7 @@
       "hint": "不是在猜职业。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "文武双全，打一字？"
@@ -4613,7 +4614,7 @@
       "hint": "把动物换成汉字部件。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "半边有鳞半边毛，半边入水半边跑，打一字？"
@@ -4661,7 +4662,7 @@
       "hint": "从意思转向字形。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "古时候的月亮，打一字？"
@@ -4677,7 +4678,7 @@
       "hint": "念头在这里指字的上半部。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "打断念头，打一字？"
@@ -4693,7 +4694,7 @@
       "hint": "注意上方是否出头。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "二人力大顶破天，打一字？"
@@ -4709,7 +4710,7 @@
       "hint": "两块土不是并排放。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "一个人搬两个土，打一字？"
@@ -4760,7 +4761,7 @@
       "hint": "先确定变化的是哪一种东西。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么东西加上10个还剩10个，去掉10个还是10个？"
@@ -4776,7 +4777,7 @@
       "hint": "这道题不是普通除法。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_1170"
       ],
@@ -4832,7 +4833,7 @@
       "hint": "别漏掉第三个孩子。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1228",
         "q_logic_1232",
@@ -4890,7 +4891,7 @@
       "hint": "不翼而飞也能按字面理解。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_1254"
       ],
@@ -5051,7 +5052,7 @@
       "hint": "仔细看时间范围。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "今天上午只上半天课，学生为什么不高兴？"
@@ -5120,7 +5121,7 @@
       "hint": "外皮是绿的，切开以后里面是什么颜色？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_598",
         "q_food_1007",
@@ -5171,7 +5172,7 @@
       "hint": "怕水的东西，是用什么做的？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_659",
         "q_life_1060",
@@ -5259,7 +5260,7 @@
       "hint": "这张草稿本来就是他写错的那张。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_813",
         "q_number_1096",
@@ -5349,7 +5350,7 @@
       "hint": "它们的腿适合一步步走那么远吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1037",
         "q_animal_1228",
@@ -5374,7 +5375,7 @@
       "hint": "里面装的是会随温度上涨的东西。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_747",
         "q_life_651",
@@ -5399,7 +5400,7 @@
       "hint": "白白的脸上，两个眼圈是黑的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1211",
         "q_animal_1020",
@@ -5422,7 +5423,7 @@
       "hint": "把「勿相忘」读成小狗的叫声试试。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "为什么有钱人家的狗比较安静？"
@@ -5454,7 +5455,7 @@
       "hint": "「千万」在这里是数量，还是语气？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "台风天要带多少钱才能出门？"
@@ -5470,7 +5471,7 @@
       "hint": "被冤枉的时候，真的会拿一口锅背上吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1001",
         "q_food_627"
@@ -5533,7 +5534,7 @@
       "hint": "名字里带「云」，就一定真是天上的云吗？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_nature_684",
         "q_nature_1009"
@@ -5588,7 +5589,7 @@
       "hint": "成语里出现了两次的那个数。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_712",
         "q_number_1008"
@@ -5627,7 +5628,7 @@
       "hint": "天黑上班、天亮下班，那叫什么班？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "猫头鹰为什么白天睡觉？"
@@ -5708,7 +5709,7 @@
       "hint": "这里的「山」是说数量多，还是真石头？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_614",
         "q_life_683"
@@ -5743,7 +5744,7 @@
       "hint": "替别人顶下过错的那种「羊」。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_542",
         "q_animal_1218",
@@ -5766,7 +5767,7 @@
       "hint": "穿水手服、说话声音很特别的那只鸭子。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1004",
         "q_animal_1075"
@@ -5785,7 +5786,7 @@
       "hint": "已经四条腿了，还算是蛇吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1005",
         "q_animal_1076"
@@ -5804,7 +5805,7 @@
       "hint": "这是在形容他，还是真有条虫？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1006",
         "q_animal_1077"
@@ -5844,7 +5845,7 @@
       "hint": "成语里藏了两种会叫的鸟。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1010",
         "q_animal_1081"
@@ -5882,7 +5883,7 @@
       "hint": "是形容爱看书，还是真把纸吃了？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1017",
         "q_animal_1088"
@@ -5901,7 +5902,7 @@
       "hint": "把「熊猫」两个字倒过来念。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1024",
         "q_animal_1095"
@@ -5920,7 +5921,7 @@
       "hint": "尾巴一展开，上面有很多「眼睛」花纹。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1025",
         "q_animal_1096"
@@ -5939,7 +5940,7 @@
       "hint": "名字里有「猫」，吃的却是竹子。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1033",
         "q_animal_1104",
@@ -5981,7 +5982,7 @@
       "hint": "这里的「吃」是吞进肚子吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1019",
         "q_logic_1052",
@@ -6010,7 +6011,7 @@
       "hint": "「吃透」说的是脑子还是肚子？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1070"
       ],
@@ -6074,7 +6075,7 @@
       "hint": "这里的「碗」是比喻，说的是工作稳不稳。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_1136",
         "q_life_622",
@@ -6216,7 +6217,7 @@
       "hint": "夏天夜里一闪一闪的「小灯笼」。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_nature_1034",
         "q_nature_681",
@@ -6372,7 +6373,7 @@
       "hint": "「村」中间添进去以后，右边变成了什么？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_750",
         "q_word_1024"
@@ -6391,7 +6392,7 @@
       "hint": "出头以后，上面就多冒出一个尖。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_403",
         "q_word_935"
@@ -6411,7 +6412,7 @@
       "hint": "「大」压在「示」上面。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_408",
         "q_word_757",
@@ -6432,7 +6433,7 @@
       "hint": "左边是数字，右边是太阳。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_410",
         "q_word_759",
@@ -6453,7 +6454,7 @@
       "hint": "把「一」横在「人」的头顶上。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_115",
         "q_word_762",
@@ -6475,7 +6476,7 @@
       "hint": "「人」钻进「内」的里面。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_415",
         "q_word_764",
@@ -6496,7 +6497,7 @@
       "hint": "「龙」的底下加一件「衣」。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_770",
         "q_word_1045"
@@ -6515,7 +6516,7 @@
       "hint": "一撇从「心」上穿过去。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_772",
         "q_word_1047"
@@ -6534,7 +6535,7 @@
       "hint": "框里有十字田埂，是种地的那一块。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_773",
         "q_word_1048"
@@ -6553,7 +6554,7 @@
       "hint": "剩下的那一半单独看，像哪个数字？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_774",
         "q_word_1049"
@@ -6572,7 +6573,7 @@
       "hint": "「青」的上半 ＋「紫」的下半。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_775",
         "q_word_1050"
@@ -6591,7 +6592,7 @@
       "hint": "「句」和「多」并排站。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_778",
         "q_word_1053"
@@ -6610,7 +6611,7 @@
       "hint": "「广」的里面放一个「日」。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_782",
         "q_word_1057"
@@ -6648,7 +6649,7 @@
       "hint": "「气」少掉中间那一横。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_785",
         "q_word_1060"
@@ -6667,7 +6668,7 @@
       "hint": "四个「口」围住一个「大」，再给「大」添一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_786",
         "q_word_1137",
@@ -6688,7 +6689,7 @@
       "hint": "那一撇竖起来，就换了个字。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_788",
         "q_word_1173",
@@ -6709,7 +6710,7 @@
       "hint": "古代用它来量米，十升是一石。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_789",
         "q_word_912"
@@ -6728,7 +6729,7 @@
       "hint": "「导」的下半 ＋「体」的左边。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_790",
         "q_word_913"
@@ -6873,7 +6874,7 @@
       "hint": "它织的网，是用来粘虫子的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1275",
         "q_animal_1325",
@@ -6898,7 +6899,7 @@
       "hint": "两只羊和十只羊，哪边吃得多？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "为什么白羊比黑羊吃得多？"
@@ -6914,7 +6915,7 @@
       "hint": "人属于哪一类生物？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_1144",
         "q_logic_1103",
@@ -6937,7 +6938,7 @@
       "hint": "读快一点，「抱米花」听起来像什么零食。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1205"
       ],
@@ -6993,7 +6994,7 @@
       "hint": "它一路吃过来，身后还剩什么？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "为什么好马不吃回头草？"
@@ -7044,7 +7045,7 @@
       "hint": "肚子上有个口袋，装着宝宝一起跳。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么鼠不怕猫？"
@@ -7060,7 +7061,7 @@
       "hint": "「火锅」吃的是锅，还是锅里的东西？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么锅可以吃？"
@@ -7076,7 +7077,7 @@
       "hint": "断成「花生了米」，那是谁在生？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1204"
       ],
@@ -7095,7 +7096,7 @@
       "hint": "把「生」当成「生孩子」来读。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1157",
         "q_food_1238"
@@ -7135,7 +7136,7 @@
       "hint": "新电器盒子里，教你怎么用的那张纸。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1078"
       ],
@@ -7227,7 +7228,7 @@
       "hint": "歌词只说星星不说话，那谁最沉默？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "太阳、月亮、星星哪个比较沉默？"
@@ -7243,7 +7244,7 @@
       "hint": "「公公」是称呼人，还是把太阳当成人？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "太阳、月亮、星星谁是男的？"
@@ -7350,7 +7351,7 @@
       "hint": "「机灵鬼」是夸人，还是真的鬼？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么鬼大家都喜欢？"
@@ -7366,7 +7367,7 @@
       "hint": "切四刀，能得到几段？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_1202"
       ],
@@ -7479,7 +7480,7 @@
       "hint": "这里问的是「你叫什么」，还是「什么字」？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_1115",
         "q_number_1158",
@@ -7502,7 +7503,7 @@
       "hint": "碎的是饼干，敲的那个还完好。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1195"
       ],
@@ -7539,7 +7540,7 @@
       "hint": "一根小棍立在地上，右边落了一点。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_932"
       ],
@@ -7558,7 +7559,7 @@
       "hint": "「广」的里面一个「付」。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_930"
       ],
@@ -7577,7 +7578,7 @@
       "hint": "换成同音的那个数字单位。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "一颗心值多少钱？"
@@ -7609,7 +7610,7 @@
       "hint": "这个成语形容的是路，还是两个人？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1016"
       ],
@@ -7628,7 +7629,7 @@
       "hint": "「需」的上半 ＋「留」的下半。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "需要一半留下一半打一字"
@@ -7644,7 +7645,7 @@
       "hint": "煮熟的那只还能动吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_204",
         "q_animal_1164"
@@ -7682,7 +7683,7 @@
       "hint": "高兴到极点的时候，眼睛会怎样？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么东西你不高兴的时候它高兴，你高兴的时候它不高兴？"
@@ -7736,7 +7737,7 @@
       "hint": "庄稼熟了、叶子黄了的那个季节。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1138",
         "q_word_922",
@@ -7780,7 +7781,7 @@
       "hint": "饭刚煮好，闻起来是什么味？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_924"
       ],
@@ -7798,7 +7799,7 @@
       "hint": "一点一横下面两个「口」，一个套一个。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_925",
         "q_word_1076"
@@ -7887,7 +7888,7 @@
       "hint": "边变长了，张开的程度变了吗？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1104",
         "q_life_204"
@@ -7908,7 +7909,7 @@
       "hint": "镜子里那个人，什么时候跟你做一样的动作？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "小华在家里，和谁长得最像？"
@@ -8018,7 +8019,7 @@
       "hint": "照片转半圈，上下会怎么样？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1057",
         "q_logic_1140"
@@ -8039,7 +8040,7 @@
       "hint": "能把骨头照出来的那种片子。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1058"
       ],
@@ -8098,7 +8099,7 @@
       "hint": "她手上正在洗的，是谁的衣服？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1135"
       ],
@@ -8157,7 +8158,7 @@
       "hint": "动物园里管着所有人的那个人。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "万兽之王是谁？"
@@ -8173,7 +8174,7 @@
       "hint": "手撑着自己，力气从哪儿来？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "大力士永远举不起什么？"
@@ -8205,7 +8206,7 @@
       "hint": "两根绳子，两边一起往后拽。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_life_210"
       ],
@@ -8354,7 +8355,7 @@
       "hint": "说大话的时候，我们在「吹」什么。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么牛会飞？"
@@ -8425,7 +8426,7 @@
       "hint": "北极和南极隔着整个地球。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "北极熊为什么不吃企鹅？"
@@ -8441,7 +8442,7 @@
       "hint": "把「猪鼓励」读快一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1172"
       ],
@@ -8460,7 +8461,7 @@
       "hint": "把「马拎鼠」读快一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "野马把老鼠拎起来（打一蔬菜）"
@@ -8476,7 +8477,7 @@
       "hint": "把「鼠骗」读快一点听听。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1173"
       ],
@@ -8495,7 +8496,7 @@
       "hint": "「离开」的第一个字，读起来像哪种水果。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么水果最爱一个人待着？"
@@ -8511,7 +8512,7 @@
       "hint": "这是随口一喊，还是真的有位爷爷？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "从来没见过的爷爷是什么爷爷？"
@@ -8527,7 +8528,7 @@
       "hint": "「十」压在「兄」上面。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1072"
       ],
@@ -8546,7 +8547,7 @@
       "hint": "「兔」头上盖一个秃宝盖。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "兔子戴帽，无辜被告，打一字。"
@@ -8562,7 +8563,7 @@
       "hint": "「围」去掉外框，里面换成单人旁。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "与人解围，打一字。"
@@ -8578,7 +8579,7 @@
       "hint": "「谁」的言字旁换成两点水。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "标准点，打一字。"
@@ -8594,7 +8595,7 @@
       "hint": "「节」去掉草字头，底下再补一横。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "节后一相逢，打一字。"
@@ -8610,7 +8611,7 @@
       "hint": "把上面那部分拿掉，只剩下面一半。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "留下一半，打一字。"
@@ -8626,7 +8627,7 @@
       "hint": "「包」的上面下起了雨。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "包头下雪了，打一字。"
@@ -8642,7 +8643,7 @@
       "hint": "哪个字加个「口」，就成了「咬」？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "一口咬定，打一字。"
@@ -8747,7 +8748,7 @@
       "hint": "墙上挂着，一格一格写着日期。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1245",
         "q_logic_1204"
@@ -8868,7 +8869,7 @@
       "hint": "用手指摸着读的那种字。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_1205"
       ],
@@ -8887,7 +8888,7 @@
       "hint": "「数一数二」也可以就是字面意思。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_number_1034"
       ],
@@ -8927,7 +8928,7 @@
       "hint": "脚和地面之间，还隔着什么？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "小张走路脚从不沾地，为什么？"
@@ -8943,7 +8944,7 @@
       "hint": "它本来就是石头做的，会累吗？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "为什么自由女神像老站在纽约港？"
@@ -8975,7 +8976,7 @@
       "hint": "「人」站在「云」的上面。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1208"
       ],
@@ -8994,7 +8995,7 @@
       "hint": "在「牛」的底下垫一横。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1071"
       ],
@@ -9013,7 +9014,7 @@
       "hint": "「上」和「下」上下叠，共用中间一横。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "上下难分开，打一字？"
@@ -9077,7 +9078,7 @@
       "hint": "白天窗边的亮光，是从哪儿来的？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "小明天天坐在桌前读书，为什么不开台灯？"
@@ -9093,7 +9094,7 @@
       "hint": "观众明知是假的，为什么还鼓掌？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么最会弄虚作假？"
@@ -9109,7 +9110,7 @@
       "hint": "我们脚下这个巨大的球，一直在转。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_nature_1125"
       ],
@@ -9128,7 +9129,7 @@
       "hint": "名字吉利，不等于真能长出钱来。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_food_1172"
       ],
@@ -9147,7 +9148,7 @@
       "hint": "「发火」也可以是人在生气。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么样的火没有烟？"
@@ -9163,7 +9164,7 @@
       "hint": "蜗牛背上背着的，是壳还是真房子？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_nature_1153"
       ],
@@ -9198,7 +9199,7 @@
       "hint": "「视」去「见」、「听」去「口」，剩下的拼起来。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "视而不见，听而不闻（打一字）"
@@ -9230,7 +9231,7 @@
       "hint": "不想让第三个人听见，说话得怎么样？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_logic_937",
         "q_logic_823",
@@ -9289,7 +9290,7 @@
       "hint": "数一数，毛毛虫一共有多少只脚？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "毛毛虫回家说了句话，爸爸就晕倒了，说的啥？"
@@ -9305,7 +9306,7 @@
       "hint": "把「淘汰狼」读快一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1251",
         "q_animal_1302"
@@ -9358,7 +9359,7 @@
       "hint": "「三」「人」「日」从下往上摞。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "三人一日去观景，打一字？"
@@ -9374,7 +9375,7 @@
       "hint": "「口」的上方加一个「木」。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "嘴上长了一棵树，打一字？"
@@ -9422,7 +9423,7 @@
       "hint": "「十」配上三点水。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "一字十三点，打一字？"
@@ -9438,7 +9439,7 @@
       "hint": "「雨」下面压着一个横放的山形。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1107"
       ],
@@ -9457,7 +9458,7 @@
       "hint": "这是人名里的一个字，还是真能走过去的桥？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么桥不能走？"
@@ -9473,7 +9474,7 @@
       "hint": "铺路用、干了会变硬的那种「泥」。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么泥不长草？"
@@ -9505,7 +9506,7 @@
       "hint": "把「生」当成「生孩子」。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "风的孩子叫什么？"
@@ -9521,7 +9522,7 @@
       "hint": "「加」的右边 ＋「减」的右边。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "加一半，减一半，打一字？"
@@ -9537,7 +9538,7 @@
       "hint": "「给」的左边 ＋「留」的下边。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "给一半，留一半，打一字？"
@@ -9553,7 +9554,7 @@
       "hint": "两个「口」，一个套在另一个外面。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_883",
         "q_word_771",
@@ -9574,7 +9575,7 @@
       "hint": "「日」的下方加一个「十」。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1205"
       ],
@@ -9593,7 +9594,7 @@
       "hint": "「月」站到「旁」的左边去。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "月亮旁边站，打一字？"
@@ -9665,7 +9666,7 @@
       "hint": "「逃」读起来像哪种水果？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "老鼠见了猫（猜一种水果）"
@@ -9681,7 +9682,7 @@
       "hint": "「结茧」和哪个词同音？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "为什么蚕宝宝很有钱？"
@@ -9697,7 +9698,7 @@
       "hint": "「小白 two」读出来像什么动物？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_word_1164"
       ],
@@ -9716,7 +9717,7 @@
       "hint": "「树、马、像鸡」读快一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么植物和动物像鸡？"
@@ -9732,7 +9733,7 @@
       "hint": "「美丽」听成「没力」。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "茉莉花、太阳花、玫瑰花哪朵花最没力？"
@@ -9783,7 +9784,7 @@
       "hint": "每句话有几个字，就收几元？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "刻字先生刻隶书4角，刻仿宋体6角，刻名章8角，单价多少？"
@@ -9815,7 +9816,7 @@
       "hint": "把「天生我材」重新断一次句。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "天的孩子叫什么？"
@@ -9863,7 +9864,7 @@
       "hint": "「背多分」读快一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "毕加索给学生什么启示？"
@@ -9879,7 +9880,7 @@
       "hint": "「夜夜」听起来像哪个称呼？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "谁想起妈妈的话就会哭？"
@@ -9895,7 +9896,7 @@
       "hint": "「纸生鸡」读快一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "鸡的妈妈是谁？"
@@ -9911,7 +9912,7 @@
       "hint": "「虎是丹丹」里，谁被叫成了丹丹？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "丹丹是小狗还是小老虎的名字？"
@@ -9943,7 +9944,7 @@
       "hint": "一共拿走了几个不同的字母？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "26个字母ET走了还剩几个？"
@@ -9959,7 +9960,7 @@
       "hint": "「大白仨」读快一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "大白+大白+大白=？"
@@ -10055,7 +10056,7 @@
       "hint": "「帮手」说的是一双手，还是一个人？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么手买不到东西？"
@@ -10103,7 +10104,7 @@
       "hint": "成语说的是防守牢不牢，还是在说材料？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "什么墙最硬？"
@@ -10119,7 +10120,7 @@
       "hint": "木头自己会浮起来吗？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "木头重5吨从上游运下游要多大船？"
@@ -10135,7 +10136,7 @@
       "hint": "这是形容志向，还是真去量一量？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "世界上什么东西比天更高？"
@@ -10222,7 +10223,7 @@
       "hint": "把这些部分从上到下摞起来。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "去一人还有一口，去一口还有一人，打一字？"
@@ -10254,7 +10255,7 @@
       "hint": "留意题目没有说出的假设，以及重复描述的部分。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "十五个人，打一字？"
@@ -10270,7 +10271,7 @@
       "hint": "留意题目没有说出的假设，以及重复描述的部分。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "加倍，打一字？"
@@ -10374,7 +10375,7 @@
       "hint": "留意题目没有说出的假设，以及重复描述的部分。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "一队骆驼，4只前面有4只，4只后面有4只，4只中间有4只，共几只？"
@@ -10414,7 +10415,7 @@
       "hint": "成语拿老鼠打比方，不等于它真最胆小。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1011",
         "q_animal_1082"
@@ -10433,7 +10434,7 @@
       "hint": "这是夸人胆大，还是真要换个器官？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [
         "q_animal_1012",
         "q_animal_1083"
@@ -10468,7 +10469,7 @@
       "hint": "想想锁和什么，本来就是配成一对的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "最坚固的锁最怕什么？"
@@ -10516,7 +10517,7 @@
       "hint": "少了尾巴，它还是原来那种动物吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": [
         "蝌蚪没有尾巴变成青蛙，那猴子没有尾巴是什么？"
@@ -10644,7 +10645,7 @@
       "hint": "新剪出来的边，两端会发生什么？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10714,7 +10715,7 @@
       "hint": "它夜里出来找果子吃，个子小小的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10728,7 +10729,7 @@
       "hint": "它一层一层包着，紫皮或黄皮。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10742,7 +10743,7 @@
       "hint": "它长在地下，小兔子也很爱吃。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10756,7 +10757,7 @@
       "hint": "晚上天黑了，你抬头再找找看。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10770,7 +10771,7 @@
       "hint": "它凉凉的，跑一圈后背就会湿湿的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10784,7 +10785,7 @@
       "hint": "它硬硬的，有一道一道螺旋的花纹。",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10798,7 +10799,7 @@
       "hint": "它一般装在大门旁边的墙上。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10812,7 +10813,7 @@
       "hint": "它住在文具盒的小瓶子里。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10826,7 +10827,7 @@
       "hint": "它有红、黄、绿三种颜色。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10840,7 +10841,7 @@
       "hint": "它喜欢成群跑，长得像马。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10854,7 +10855,7 @@
       "hint": "它住在树林里，秋天忙着囤松果。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10868,7 +10869,7 @@
       "hint": "它秋天成熟，一颗一颗甜津津。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10882,7 +10883,7 @@
       "hint": "早上梳头时妈妈会用它。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10896,7 +10897,7 @@
       "hint": "它下雨后常常从土里钻到地面上。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10910,7 +10911,7 @@
       "hint": "它吐着小泡泡，游来游去很漂亮。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10924,7 +10925,7 @@
       "hint": "它放在床头，能告诉我们几点了。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10938,7 +10939,7 @@
       "hint": "它有几片大叶子，会转圈圈。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10952,7 +10953,7 @@
       "hint": "它夏天常开，冬天也能吹暖风。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10966,7 +10967,7 @@
       "hint": "公园两块长木板中间架个支点，两个小朋友一上一下晃来晃去。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10980,7 +10981,7 @@
       "hint": "春节晚上噼里啪啦响，小朋友捂着耳朵看它在空中炸开花。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -10994,7 +10995,7 @@
       "hint": "夜空中它一明一暗，这个发音也当\"躲闪、闪开\"讲。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11008,7 +11009,7 @@
       "hint": "别忘了开始那一刻放的第一炮，它也得算进去。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11044,15 +11045,17 @@
       "id": "q_candidate_20261021_6_8_007",
       "ageGroup": "6-8",
       "category": "number",
-      "question": "有两个一样的数，加起来和乘起来结果一模一样，它们是几？",
-      "answer": "2和2（2+2=4，2×2=4）",
-      "explanation": "别的数加和乘结果都不一样，偏偏2很特别：2加2是4，2乘2也是4，两边正好凑成一样。",
-      "hint": "伸出两只小手，每只手比出两根手指，先数一数、再乘一乘。",
+      "question": "一对一样的正整数闹别扭，一个想用加号，一个想用乘号。换了符号结果却没变，它们都是几？",
+      "answer": "都是二",
+      "explanation": "二加二和二乘二都等于四。加起来是两份，乘起来也恰好是两份。",
+      "hint": "正整数从一开始，试试最小的几个。",
       "difficulty": 1,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "有两个一样的数，加起来和乘起来结果一模一样，它们是几？"
+      ]
     },
     {
       "id": "q_candidate_20261021_6_8_008",
@@ -11092,7 +11095,7 @@
       "hint": "放进冰箱冻过夜，拿出来硬得像小块冰砖的那种豆制品。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11106,7 +11109,7 @@
       "hint": "它眼睛外面少了一样我们人人都有的小薄片，所以想闭眼也做不到。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11120,7 +11123,7 @@
       "hint": "它要是两只脚都缩起来，会发生什么站不住的事？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11142,15 +11145,17 @@
       "id": "q_candidate_20261021_6_8_014",
       "ageGroup": "6-8",
       "category": "animal",
-      "question": "抓到什么样的\"贼\"，要马上送它去\"判刑\"？",
-      "answer": "乌贼",
-      "explanation": "小偷做了坏事要送警察，可\"乌贼\"是一种会喷墨的海里动物。这里把名字里的\"贼\"字故意当成小偷来讲。",
-      "hint": "住在大海里，遇到危险就喷出一股黑墨水赶跑敌人的软体动物。",
+      "question": "海里有个“贼”，遇到危险就喷墨逃走。它没偷东西，为什么叫它贼？",
+      "answer": "它叫乌贼",
+      "explanation": "这里的贼是海洋动物名字的一部分，跟偷东西没有关系。",
+      "hint": "名字有两个字，第一个字跟乌鸦一样。",
       "difficulty": 2,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "抓到什么样的\"贼\"，要马上送它去\"判刑\"？"
+      ]
     },
     {
       "id": "q_candidate_20261021_6_8_015",
@@ -11170,15 +11175,17 @@
       "id": "q_candidate_20261021_6_8_016",
       "ageGroup": "6-8",
       "category": "logic",
-      "question": "半夜12点外面正在下大雨，请问再过72小时，天上会不会出太阳？",
-      "answer": "不会，因为再过72小时还是半夜12点，半夜没有太阳",
-      "explanation": "72小时正好是三整天，钟面转了三圈又回到半夜12点。那时候还是黑漆漆的夜晚，太阳根本没出来，跟下不下雨没关系。",
-      "hint": "先算一算72小时是几整天，再看看那个时候天上是亮的还是黑的。",
+      "question": "在北京，半夜十二点正下着雨。小熊说明明再过七十二小时就能晒太阳了，你同意吗？",
+      "answer": "不同意，那时还是半夜",
+      "explanation": "七十二小时正好是三整天，北京当地的钟表又走到了半夜，与下不下雨无关。",
+      "hint": "先把小时换成整天。",
       "difficulty": 2,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "半夜12点外面正在下大雨，请问再过72小时，天上会不会出太阳？"
+      ]
     },
     {
       "id": "q_candidate_20261021_6_8_017",
@@ -11190,7 +11197,7 @@
       "hint": "不是问要上几年学，而是把这所学校的名字念出来本身要多久。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11218,7 +11225,7 @@
       "hint": "先找最接近一千的三位数8，再看还差多少。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11288,7 +11295,7 @@
       "hint": "下雨的时候，雨水从天上淋下来，就像人在做什么？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11302,7 +11309,7 @@
       "hint": "去菜市场看看，哪种蔬菜一整团像个圆脑袋？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11316,7 +11323,7 @@
       "hint": "画画时你挤出来的橙色颜料，名字和哪种水果一模一样？",
       "difficulty": 1,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11330,7 +11337,7 @@
       "hint": "想一想，名字里带方位词的水果有哪些？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11344,7 +11351,7 @@
       "hint": "音乐教室里那种大大的黑色乐器，上面一排排黑白按键。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11372,7 +11379,7 @@
       "hint": "什么小虫子敢趴在百兽之王的身上吸血？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11386,7 +11393,7 @@
       "hint": "灯泡除了亮不亮，还有什么别的特征可以帮你判断？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11400,7 +11407,7 @@
       "hint": "换季受凉以后，你“抓”到了什么不舒服的东西？",
       "difficulty": 1,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11414,7 +11421,7 @@
       "hint": "墙上挂着的那个告诉你现在几点几分的东西。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11442,7 +11449,7 @@
       "hint": "答应别人的事没做到，叫打碎了什么？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11450,15 +11457,17 @@
       "id": "q_candidate_20261021_9_10_018",
       "ageGroup": "9-10",
       "category": "life",
-      "question": "什么东西一直上上下下，自己却从来没有离开过原地？",
-      "answer": "楼梯",
-      "explanation": "楼梯上的台阶有人走上走下，但楼梯本身钉在楼里不动。题目说“上上下下”容易让你想到电梯或升降机，但楼梯自己从来不会移动位置。",
-      "hint": "你每天在它上面走上走下，它却从来没有换过地方。",
+      "question": "小明说它能带人上楼，也能带人下楼，自己却一级也没挪过。它是什么？",
+      "answer": "固定的楼梯",
+      "explanation": "人踩着台阶上下走，楼梯一直留在原处。",
+      "hint": "它有一级一级的台阶。",
       "difficulty": 1,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "什么东西一直上上下下，自己却从来没有离开过原地？"
+      ]
     },
     {
       "id": "q_candidate_20261022_9_10_001",
@@ -11470,7 +11479,7 @@
       "hint": "想想一个左边是木字旁的字。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11526,7 +11535,7 @@
       "hint": "想想'山'字下面可以加什么部件。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11540,7 +11549,7 @@
       "hint": "在'字'的上面加两个点试试。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11576,15 +11585,17 @@
       "id": "q_candidate_20261022_6_8_007",
       "ageGroup": "6-8",
       "category": "logic",
-      "question": "什么镜子照不出人的样子？",
+      "question": "小明拿了个带“镜”的仪器，想看清自己的整张脸，却只能把一小片洋葱皮放大来看。是什么镜？",
       "answer": "显微镜",
-      "explanation": "显微镜是用来放大观察细菌和细胞的，它照出来的不是人的脸，而是很小很小的东西。",
-      "hint": "想想科学课上用的那种镜子。",
+      "explanation": "显微镜让人看清微小的东西，和照出整张脸的梳妆镜用处不同。",
+      "hint": "想想科学课上观察细胞的仪器。",
       "difficulty": 2,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "什么镜子照不出人的样子？"
+      ]
     },
     {
       "id": "q_candidate_20261022_6_8_008",
@@ -11596,7 +11607,7 @@
       "hint": "想想哪个动物名字里带'星'字。",
       "difficulty": 1,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11610,7 +11621,7 @@
       "hint": "想想爸爸妈妈手机里那个录音功能。",
       "difficulty": 1,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11624,7 +11635,7 @@
       "hint": "想想寄信时要在信封上贴什么。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11638,7 +11649,7 @@
       "hint": "想想下雨时你手里举着什么。",
       "difficulty": 1,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11652,7 +11663,7 @@
       "hint": "想想院子周围用来围起来的东西。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11688,15 +11699,17 @@
       "id": "q_candidate_20261022_9_10_005",
       "ageGroup": "9-10",
       "category": "logic",
-      "question": "有三张卡片，上面分别写着2、1、6。能不能排成一个可以被43除尽的三位数？",
-      "answer": "129。把写着6的卡片翻过来，6就变成了9。",
-      "explanation": "43乘3等于129。只要把写着6的那张卡片翻个面，6就变成了9，再把三张卡片排成1、2、9就行了。",
-      "hint": "卡片是可以翻面的，想想6翻过来像几。",
+      "question": "三张数字卡写着2、1、6。允许在桌面上转动卡片，怎样拼出一个能被43整除的三位数？",
+      "answer": "把6转半圈当9，拼成129",
+      "explanation": "把写着6的卡片在桌面上转一百八十度，字形变成9。43乘3正好是129。",
+      "hint": "卡片不用翻到背面。",
       "difficulty": 3,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "有三张卡片，上面分别写着2、1、6。能不能排成一个可以被43除尽的三位数？"
+      ]
     },
     {
       "id": "q_candidate_20261022_9_10_006",
@@ -11708,7 +11721,7 @@
       "hint": "想想怎么让船在水里'矮'一点。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11722,7 +11735,7 @@
       "hint": "别忘了船过河后还要有人划回来。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11736,7 +11749,7 @@
       "hint": "把两次买卖分开算，不要混在一起。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11750,7 +11763,7 @@
       "hint": "不要在纸上算数字，想想四边形剪角。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11764,7 +11777,7 @@
       "hint": "想想一天有多少个小时老板在干活。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11820,7 +11833,7 @@
       "hint": "从出生日算起，过了整整一个月叫什么？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11834,7 +11847,7 @@
       "hint": "想想你一只脚迈上台阶后接下来做什么。",
       "difficulty": 1,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11862,7 +11875,7 @@
       "hint": "想想铅笔靠在什么东西旁边就没法跨了。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11876,7 +11889,7 @@
       "hint": "想想哪个成语里有'马'和'蹄'，把蹄换成哭啼的啼。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11890,7 +11903,7 @@
       "hint": "想想是谁写的故事。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11904,7 +11917,7 @@
       "hint": "想想哪个动物的眼睛天生是红的。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11918,7 +11931,7 @@
       "hint": "想想哪个成语里有'九牛'和'一毛'。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11932,7 +11945,7 @@
       "hint": "一个是往上，一个是往下，各难一头。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11960,7 +11973,7 @@
       "hint": "想想哪个数字看起来最干净，哪个成语形容干净。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11974,7 +11987,7 @@
       "hint": "想想哪个词可以和'打破'搭配，但不是真的用手。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -11988,7 +12001,7 @@
       "hint": "想想运动会上大家为什么欢呼。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12002,7 +12015,7 @@
       "hint": "想想身体里什么“水”一直在。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12016,7 +12029,7 @@
       "hint": "想想考试得零分老师怎么说你。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12030,7 +12043,7 @@
       "hint": "把“豆杀”连读，想到一种点心。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12044,7 +12057,7 @@
       "hint": "想想不是植物的“瓜”。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12058,7 +12071,7 @@
       "hint": "想想医院里用来擦伤口的“酒”。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12072,7 +12085,7 @@
       "hint": "想想身上不小心弄破的地方。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12114,7 +12127,7 @@
       "hint": "刚从床上起来，先动哪里？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12128,7 +12141,7 @@
       "hint": "不用工具，用什么才能把地拖干净？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12136,15 +12149,17 @@
       "id": "q_life_1283_v2",
       "ageGroup": "6-8",
       "category": "life",
-      "question": "一个人从飞机上掉下来，为什么没摔死？",
-      "answer": "飞机停在地上",
-      "explanation": "飞机停在地面时掉下来不会摔死。",
-      "hint": "注意飞机在什么状态。",
+      "question": "玩具熊从飞机门口跳下来，一眨眼就站在地上。它没带降落伞，飞机也没坏，怎么回事？",
+      "answer": "飞机可能停在地面上",
+      "explanation": "听见飞机容易想到高空，其实飞机还没起飞时也能打开舱门。",
+      "hint": "飞机一定在飞吗？",
       "difficulty": 1,
       "reading": "自主阅读",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "一个人从飞机上掉下来，为什么没摔死？"
+      ]
     },
     {
       "id": "q_word_1212_v2",
@@ -12156,7 +12171,7 @@
       "hint": "想想“冰”字的结构。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12184,7 +12199,7 @@
       "hint": "想想什么场合说话要花钱。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12198,7 +12213,7 @@
       "hint": "夏天夜里什么动物在你耳边嗡嗡叫？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12212,7 +12227,7 @@
       "hint": "想想你每时每刻都在“吃”什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12240,7 +12255,7 @@
       "hint": "想想半夜三更谁最厉害。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12254,7 +12269,7 @@
       "hint": "低头看看你的鞋子。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12268,7 +12283,7 @@
       "hint": "想想他朝哪个方向走。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12282,7 +12297,7 @@
       "hint": "想想哪只轮胎根本没装在车上。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12296,7 +12311,7 @@
       "hint": "两只脚走路的下一步。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12310,7 +12325,7 @@
       "hint": "数数毛毛虫有多少只脚。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12324,7 +12339,7 @@
       "hint": "过马路时站在中间等红灯的地方。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12338,7 +12353,7 @@
       "hint": "想想哪种鹅本来就住冰天雪地。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12380,7 +12395,7 @@
       "hint": "想想哪种“人”会反复出现。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12394,7 +12409,7 @@
       "hint": "想想什么职业到处问问题。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12408,7 +12423,7 @@
       "hint": "想想用什么说话能传到很远。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12422,7 +12437,7 @@
       "hint": "每天早上送上门的是什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12436,7 +12451,7 @@
       "hint": "不用遮住整个天空，遮住哪里就行？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12450,7 +12465,7 @@
       "hint": "什么东西捂住了你的嘴巴？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12464,7 +12479,7 @@
       "hint": "不是走过去，是怎么“过去”的？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12478,7 +12493,7 @@
       "hint": "注意“都”字可能是人名。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12492,7 +12507,7 @@
       "hint": "别想着捞，想想别的办法。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12506,7 +12521,7 @@
       "hint": "算一算两个半小时是多少。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12520,7 +12535,7 @@
       "hint": "想想他为什么不直接按16楼。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12534,7 +12549,7 @@
       "hint": "除了爸爸，儿子还能是谁的孩子？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12548,7 +12563,7 @@
       "hint": "数数时全世界都写一样的是什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12562,7 +12577,7 @@
       "hint": "人活着最基本的生理活动是什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12576,7 +12591,7 @@
       "hint": "离月亮最近的时候在哪里？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12590,7 +12605,7 @@
       "hint": "圣诞节前夜出来送礼物的是谁？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12604,7 +12619,7 @@
       "hint": "门除了拉，还能怎么开？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12618,7 +12633,7 @@
       "hint": "晚上嘴不停，在吃什么小零食？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12632,7 +12647,7 @@
       "hint": "想想值钱的东西放外面会怎样。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12646,7 +12661,7 @@
       "hint": "数一下书名有几个字。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12660,7 +12675,7 @@
       "hint": "物理课上学过一个词。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12674,7 +12689,7 @@
       "hint": "比赛有规定姿势，青蛙用了什么姿势？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12702,7 +12717,7 @@
       "hint": "想想脚上穿了什么？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12716,7 +12731,7 @@
       "hint": "哪种牛只有一只角？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12744,7 +12759,7 @@
       "hint": "为什么没人劝它们？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12758,7 +12773,7 @@
       "hint": "小羊在哪里？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12786,7 +12801,7 @@
       "hint": "猴子最爱吃什么？谐音一种线。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12800,7 +12815,7 @@
       "hint": "他为什么不得不喝？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12814,7 +12829,7 @@
       "hint": "谁把盆也拿走了？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12828,7 +12843,7 @@
       "hint": "跳水跳哪里？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12856,7 +12871,7 @@
       "hint": "两个一样但不是双胞胎，那是什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12870,7 +12885,7 @@
       "hint": "谁还不会说话？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12884,7 +12899,7 @@
       "hint": "成语“不怕一万”谐音。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12898,7 +12913,7 @@
       "hint": "铅笔要怎么用？谐音一个姓。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12912,7 +12927,7 @@
       "hint": "细菌的孩子是什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12926,7 +12941,7 @@
       "hint": "背一句王维的诗。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12940,7 +12955,7 @@
       "hint": "不是打人，是打什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12954,7 +12969,7 @@
       "hint": "电走的是什么路？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12968,7 +12983,7 @@
       "hint": "不是真花的花。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -12976,15 +12991,17 @@
       "id": "q_nature_1183_v2",
       "ageGroup": "9-10",
       "category": "nature",
-      "question": "一个圆孔的直径只有1厘米，而体积达100立方米的物体能顺利通过这个孔，那它是什么？",
-      "answer": "水",
-      "explanation": "水可以流动变形，多大的孔都能过。",
-      "hint": "什么东西可以变成任何形状？",
+      "question": "整整一桶水，桶口却只有一枚硬币那么大。水能全部通过这个小口吗？",
+      "answer": "能，一点点倒出来就行",
+      "explanation": "不需要整桶水同时通过，流出去的水可以排成长长的细流。",
+      "hint": "想想水龙头里的水怎样流出来。",
       "difficulty": 2,
       "reading": "自主阅读",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "一个圆孔的直径只有1厘米，而体积达100立方米的物体能顺利通过这个孔，那它是什么？"
+      ]
     },
     {
       "id": "q_animal_1325_v2",
@@ -12996,7 +13013,7 @@
       "hint": "哪种动物谐音“迷路”？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13010,7 +13027,7 @@
       "hint": "有句俗语说谁就到？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13024,7 +13041,7 @@
       "hint": "火车走在哪里？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13038,7 +13055,7 @@
       "hint": "时钟有脚吗？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13052,7 +13069,7 @@
       "hint": "过年放的“竹”。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13066,7 +13083,7 @@
       "hint": "想想怎么让一个圈套住另一个圈。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13080,7 +13097,7 @@
       "hint": "什么都不用做就能变富翁？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13094,7 +13111,7 @@
       "hint": "用什么才能喝到底部？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13108,7 +13125,7 @@
       "hint": "哪个弟子的名字谐音成语？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13122,7 +13139,7 @@
       "hint": "写出来看看。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13136,7 +13153,7 @@
       "hint": "袜子没洞怎么穿？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13150,7 +13167,7 @@
       "hint": "什么字大家都会念错？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13164,7 +13181,7 @@
       "hint": "牛尾巴平时朝哪？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13178,7 +13195,7 @@
       "hint": "想想它要站着睡觉。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13192,7 +13209,7 @@
       "hint": "哪个动物谐音成语“无功不受禄”？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13206,7 +13223,7 @@
       "hint": "哪个成语说一和二？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13220,7 +13237,7 @@
       "hint": "有个成语说心比什么高？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13234,7 +13251,7 @@
       "hint": "哪个明星名字谐音“玛丽连”？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13248,7 +13265,7 @@
       "hint": "哪种橡皮谐音？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13262,7 +13279,7 @@
       "hint": "有首歌说什么不说话？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13276,7 +13293,7 @@
       "hint": "树会跳吗？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13290,7 +13307,7 @@
       "hint": "晒黑了会怎样？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13304,7 +13321,7 @@
       "hint": "什么时候算术会错？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13318,7 +13335,7 @@
       "hint": "传说中天上的书。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13332,7 +13349,7 @@
       "hint": "大象的宝宝是谁？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13346,7 +13363,7 @@
       "hint": "做梦时要先做什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13360,7 +13377,7 @@
       "hint": "什么医院不给人看病？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13374,7 +13391,7 @@
       "hint": "怎么把橙子变成五等份？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13388,7 +13405,7 @@
       "hint": "它是国宝，爱吃竹子。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13402,7 +13419,7 @@
       "hint": "世界上最大的鸟。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13416,7 +13433,7 @@
       "hint": "小朋友骑的那种摇马。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13430,7 +13447,7 @@
       "hint": "雨后墙上慢慢爬的小动物。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13444,7 +13461,7 @@
       "hint": "寺庙里敲的那种。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13458,7 +13475,7 @@
       "hint": "会飞的老鼠，不是蝙蝠。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13472,7 +13489,7 @@
       "hint": "它喷出的墨汁能写字。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13486,7 +13503,7 @@
       "hint": "澳大利亚的代表动物。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13500,7 +13517,7 @@
       "hint": "它懒得出了名。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13514,7 +13531,7 @@
       "hint": "秋天藏松果的小动物。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13528,7 +13545,7 @@
       "hint": "背上长满尖刺。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13542,7 +13559,7 @@
       "hint": "它能让泥土变松。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13556,7 +13573,7 @@
       "hint": "夏天夜里草丛里的小亮光。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13570,7 +13587,7 @@
       "hint": "八条腿，大钳子。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13584,7 +13601,7 @@
       "hint": "羽毛五颜六色的鸟。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13598,7 +13615,7 @@
       "hint": "力气很小但数量很多。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13612,7 +13629,7 @@
       "hint": "沙漠之舟。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13626,7 +13643,7 @@
       "hint": "爱吃香蕉。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13654,7 +13671,7 @@
       "hint": "家里挂墙上看节目的。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13668,7 +13685,7 @@
       "hint": "树上有长触角的甲虫。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13682,7 +13699,7 @@
       "hint": "嫦娥身边的兔子。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13696,7 +13713,7 @@
       "hint": "博物馆里有化石。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13710,7 +13727,7 @@
       "hint": "过年放的那种。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13738,7 +13755,7 @@
       "hint": "说人长得好看。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13752,7 +13769,7 @@
       "hint": "炒菜用的黑色调料。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13766,7 +13783,7 @@
       "hint": "脸上看东西的器官。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13780,7 +13797,7 @@
       "hint": "牙齿长在上面的骨头。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13794,7 +13811,7 @@
       "hint": "家里查用电量的表。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13808,7 +13825,7 @@
       "hint": "七夕节的故事。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13822,7 +13839,7 @@
       "hint": "宇航员坐的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13836,7 +13853,7 @@
       "hint": "荷兰的那种大风车。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13850,7 +13867,7 @@
       "hint": "生气的时候说‘肝火旺’。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13864,7 +13881,7 @@
       "hint": "钢笔吸的那种。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13878,7 +13895,7 @@
       "hint": "老板的助手。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13900,15 +13917,17 @@
       "id": "q_life_1322",
       "ageGroup": "6-8",
       "category": "life",
-      "question": "什么碗不能盛饭？",
-      "answer": "铁饭碗",
-      "explanation": "「铁饭碗」比喻工作稳定，不是真的拿铁做的碗。",
-      "hint": "比喻不会失业的工作。",
+      "question": "大家说他找到一个“铁饭碗”，他却连一粒米也装不进去。为什么？",
+      "answer": "说的是一份稳定的工作",
+      "explanation": "饭碗可以比喻谋生的工作，铁表示牢靠，手上并没有一只真的碗。",
+      "hint": "猜猜大人找工作时说的饭碗。",
       "difficulty": 2,
       "reading": "自主阅读",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "什么碗不能盛饭？"
+      ]
     },
     {
       "id": "q_life_1323",
@@ -13934,7 +13953,7 @@
       "hint": "盖房子用的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13948,7 +13967,7 @@
       "hint": "透明的那种。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13962,7 +13981,7 @@
       "hint": "芝麻馅的那种。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13976,7 +13995,7 @@
       "hint": "春天雨后长很快。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -13990,7 +14009,7 @@
       "hint": "数数用的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14004,7 +14023,7 @@
       "hint": "坐的家具。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14018,7 +14037,7 @@
       "hint": "抬头看到的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14046,7 +14065,7 @@
       "hint": "兔子爱吃。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14060,7 +14079,7 @@
       "hint": "红瓤黑籽。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14074,7 +14093,7 @@
       "hint": "端午节吃的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14088,7 +14107,7 @@
       "hint": "支撑房子的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14102,7 +14121,7 @@
       "hint": "拍黄瓜。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14116,7 +14135,7 @@
       "hint": "每周一升的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14130,7 +14149,7 @@
       "hint": "房间里照明的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14144,7 +14163,7 @@
       "hint": "像棉花糖。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14158,7 +14177,7 @@
       "hint": "老师写粉笔字的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14172,7 +14191,7 @@
       "hint": "生日派对上的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14186,7 +14205,7 @@
       "hint": "铅笔盒里的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14200,7 +14219,7 @@
       "hint": "洗手用的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14214,7 +14233,7 @@
       "hint": "刚起床动哪里？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14228,7 +14247,7 @@
       "hint": "呼吸用的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14242,7 +14261,7 @@
       "hint": "眉毛上面。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14256,7 +14275,7 @@
       "hint": "爷爷奶奶戴的。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14270,7 +14289,7 @@
       "hint": "打球时对面的人。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14284,7 +14303,7 @@
       "hint": "房间两面墙交界的地方。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14312,7 +14331,7 @@
       "hint": "炒菜放的黑色食材。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14326,7 +14345,7 @@
       "hint": "cosplay用的。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14354,7 +14373,7 @@
       "hint": "生气的时候说‘脾气大’。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14368,7 +14387,7 @@
       "hint": "夏天跑几圈就有。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14382,7 +14401,7 @@
       "hint": "比喻说话扫兴的人。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14396,7 +14415,7 @@
       "hint": "山上的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14410,7 +14429,7 @@
       "hint": "尝味道用的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14424,7 +14443,7 @@
       "hint": "脸上的视觉器官。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14438,7 +14457,7 @@
       "hint": "脑袋两边。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14452,7 +14471,7 @@
       "hint": "脸上中间。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14466,7 +14485,7 @@
       "hint": "狐狸以什么出名？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14480,7 +14499,7 @@
       "hint": "数数有几头。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14494,7 +14513,7 @@
       "hint": "狼进去看到了什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14508,7 +14527,7 @@
       "hint": "鸭子的脚是什么样的？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14522,7 +14541,7 @@
       "hint": "贴墙上的那种纸叫什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14536,7 +14555,7 @@
       "hint": "它身上有什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14550,7 +14569,7 @@
       "hint": "企鹅手够不到哪里？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14564,7 +14583,7 @@
       "hint": "龟兔赛跑的故事。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14592,7 +14611,7 @@
       "hint": "墙上捉蚊子的。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14606,7 +14625,7 @@
       "hint": "早餐吃的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14620,7 +14639,7 @@
       "hint": "他是做什么工作的？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14634,7 +14653,7 @@
       "hint": "一吹就大的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14648,7 +14667,7 @@
       "hint": "吃饭用的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14690,7 +14709,7 @@
       "hint": "头发掉了戴什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14704,7 +14723,7 @@
       "hint": "夏天跑步后额头的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14732,7 +14751,7 @@
       "hint": "射击时怎么瞄准？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14746,7 +14765,7 @@
       "hint": "狗夏天怎么降温？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14760,7 +14779,7 @@
       "hint": "老虎的宝宝。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14774,7 +14793,7 @@
       "hint": "果园里种的是什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14788,7 +14807,7 @@
       "hint": "遇到鬼你会喊什么？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14816,7 +14835,7 @@
       "hint": "孔子是老人。",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14844,7 +14863,7 @@
       "hint": "坐在谁身上？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14872,7 +14891,7 @@
       "hint": "路上堵车叫什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14886,7 +14905,7 @@
       "hint": "谁撞谁？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14914,7 +14933,7 @@
       "hint": "晚上为什么黑？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14928,7 +14947,7 @@
       "hint": "除了兄弟姐妹还有谁是父母生的？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14942,7 +14961,7 @@
       "hint": "市场会动吗？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14956,7 +14975,7 @@
       "hint": "掉下来会伤到人。",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14984,7 +15003,7 @@
       "hint": "睡觉的时候做什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -14998,7 +15017,7 @@
       "hint": "是一个接一个吃吗？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15026,7 +15045,7 @@
       "hint": "学生什么没做要受罚？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15040,7 +15059,7 @@
       "hint": "第一步做什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15054,7 +15073,7 @@
       "hint": "她们家门朝向？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15068,7 +15087,7 @@
       "hint": "哪个月天数最少？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15082,7 +15101,7 @@
       "hint": "报纸上什么信息不会错？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15096,7 +15115,7 @@
       "hint": "这是真的吗？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15110,7 +15129,7 @@
       "hint": "盖房子第一步做什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15124,7 +15143,7 @@
       "hint": "什么最痛？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15138,7 +15157,7 @@
       "hint": "低桥退水后露出来了吗？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15152,7 +15171,7 @@
       "hint": "卡片可以翻面吗？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15166,7 +15185,7 @@
       "hint": "钱没了，口袋上多了什么？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15180,7 +15199,7 @@
       "hint": "12点整算几次？",
       "difficulty": 3,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15208,7 +15227,7 @@
       "hint": "猫来了其他老鼠会怎样？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15222,7 +15241,7 @@
       "hint": "口袋可以套在一起吗？",
       "difficulty": 3,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15236,7 +15255,7 @@
       "hint": "4×4等于多少？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15264,7 +15283,7 @@
       "hint": "什么游戏拳头赢剪刀？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15292,7 +15311,7 @@
       "hint": "两只盘子怎么分三个？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15306,7 +15325,7 @@
       "hint": "牛拴在哪里？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15320,7 +15339,7 @@
       "hint": "活的狐狸会怎样？",
       "difficulty": 1,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15334,7 +15353,7 @@
       "hint": "船会随着水位怎样？",
       "difficulty": 2,
       "reading": "自主阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15348,7 +15367,7 @@
       "hint": "一只手有五根，另一只手也一样多。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15362,7 +15381,7 @@
       "hint": "先算一只，再加上另一只的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15376,7 +15395,7 @@
       "hint": "吃掉的那块已经不在桌上了。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15390,7 +15409,7 @@
       "hint": "看看车子的两边各有一个还是两个。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15404,7 +15423,7 @@
       "hint": "从星期一一直数到星期日。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15418,7 +15437,7 @@
       "hint": "这个图形的名字里就藏着答案。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15432,7 +15451,7 @@
       "hint": "别忘了把自己也算进去。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15446,7 +15465,7 @@
       "hint": "想一想哪个数字长得圆圆的、上下一样。",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15460,7 +15479,7 @@
       "hint": "两个再往上加一个。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15474,7 +15493,7 @@
       "hint": "掰一次会分成几份？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15488,7 +15507,7 @@
       "hint": "从五开始往回数两个。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15502,7 +15521,7 @@
       "hint": "飞走的那一只要从总数里减掉。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15516,7 +15535,7 @@
       "hint": "锯掉的那一刀会不会锯出新角来？",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15530,7 +15549,7 @@
       "hint": "一个一个数，别漏掉最后一个。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15544,7 +15563,7 @@
       "hint": "一刀下去会把蛋糕分成几边？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15558,7 +15577,7 @@
       "hint": "一共四个人，先把自己那一个去掉。",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15572,7 +15591,7 @@
       "hint": "数得越往后，数字就越大。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15586,7 +15605,7 @@
       "hint": "从十开始往回倒数三个。",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15628,7 +15647,7 @@
       "hint": "冬天下雪时，抬头看看天上飘着的。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15642,7 +15661,7 @@
       "hint": "跟妈妈逛超市时推的那个。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15656,7 +15675,7 @@
       "hint": "抬头看看夜空里那个圆圆的。",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15664,15 +15683,17 @@
       "id": "q_word_3-5_306",
       "ageGroup": "3-5",
       "category": "word",
-      "question": "写铅笔字的时候要把它摘下来，写完再戴回去，这个“帽”是什么？",
+      "question": "小明的水彩笔写字时要摘帽，休息时又要戴帽。这顶帽子是什么？",
       "answer": "笔帽",
-      "explanation": "笔帽套在铅笔尖的那一头，写字时摘下来，写完再套回去。",
-      "hint": "它戴在铅笔的头上，不是戴在人头上。",
+      "explanation": "笔帽套在笔尖外面，盖上它能减慢墨水变干的速度。",
+      "hint": "找找笔尖外面的保护套。",
       "difficulty": 1,
       "reading": "家长陪读",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "写铅笔字的时候要把它摘下来，写完再戴回去，这个“帽”是什么？"
+      ]
     },
     {
       "id": "q_word_3-5_307",
@@ -15726,7 +15747,7 @@
       "hint": "它张开的时候像一朵大蘑菇。",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15740,7 +15761,7 @@
       "hint": "泡茶的时候，桌上摆着的那个。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15748,15 +15769,17 @@
       "id": "q_word_3-5_312",
       "ageGroup": "3-5",
       "category": "word",
-      "question": "什么“鸭”不会游泳，却天天陪你洗澡？",
-      "answer": "橡皮鸭",
-      "explanation": "橡皮鸭是洗澡时的玩具，只会浮在水面上，不会自己游。",
-      "hint": "澡盆里那只黄黄的、会捏响的。",
+      "question": "浴缸里的小黄鸭没划一下脚，却一直浮在水面上。为什么不用喂它吃饭？",
+      "answer": "它是玩具鸭",
+      "explanation": "小黄鸭看着像真鸭，里面却装着空气，陪人洗澡也不会饿。",
+      "hint": "捏一捏，它可能会吱吱响。",
       "difficulty": 1,
       "reading": "家长陪读",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "什么“鸭”不会游泳，却天天陪你洗澡？"
+      ]
     },
     {
       "id": "q_life_9-10_401",
@@ -15768,7 +15791,7 @@
       "hint": "水不一定只用“水”的样子存在。",
       "difficulty": 1,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15782,7 +15805,7 @@
       "hint": "想想冻好的冰块为什么能把盒子撑开。",
       "difficulty": 2,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15796,7 +15819,7 @@
       "hint": "两样东西都在同一个房间里待着。",
       "difficulty": 2,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15810,7 +15833,7 @@
       "hint": "想想颜色和吸热之间的关系。",
       "difficulty": 1,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15824,7 +15847,7 @@
       "hint": "那层黑黑的表面其实很薄。",
       "difficulty": 1,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15838,7 +15861,7 @@
       "hint": "水和电放在一起会怎么样？",
       "difficulty": 1,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15852,7 +15875,7 @@
       "hint": "变色的只是露在外面的那一层。",
       "difficulty": 2,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15866,7 +15889,7 @@
       "hint": "一直大火滚，皮和馅谁熟得更快？",
       "difficulty": 2,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15880,7 +15903,7 @@
       "hint": "微波炉里最怕那些亮闪闪的东西。",
       "difficulty": 2,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15894,7 +15917,7 @@
       "hint": "屋里有人在呼吸，也在烧水做饭。",
       "difficulty": 2,
       "reading": "自己阅读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15908,7 +15931,7 @@
       "hint": "比较一下这两个“信使”谁跑得快。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15922,7 +15945,7 @@
       "hint": "水开了，温度一定是一百度吗？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15936,7 +15959,7 @@
       "hint": "影子的长短跟着太阳的高低走。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15950,7 +15973,7 @@
       "hint": "抬头看看夜空中离我们最近的那个天体。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15964,7 +15987,7 @@
       "hint": "机翼不是一块平板，上下两面的空气跑得不一样快。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15978,7 +16001,7 @@
       "hint": "地球转的时候并不是直挺挺站着的。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -15992,7 +16015,7 @@
       "hint": "声音需要一样看不见的东西帮它送过去。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16006,7 +16029,7 @@
       "hint": "看彩虹的时候，太阳在你背后还是眼前？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16020,7 +16043,7 @@
       "hint": "水会蒸发上天，盐会不会跟着飞走？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16034,7 +16057,7 @@
       "hint": "不同的颜色穿过空气时，被“拦住”的程度并不一样。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16048,7 +16071,7 @@
       "hint": "让你流泪的东西是飘过去的，不是碰过去的。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16062,7 +16085,7 @@
       "hint": "不是水跑光了，是里面的淀粉换了姿势。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16076,7 +16099,7 @@
       "hint": "两种东西遇冷，缩得一样多吗？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16090,7 +16113,7 @@
       "hint": "水掉进滚烫的油里会“炸”开。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16104,7 +16127,7 @@
       "hint": "想一想“发酵”这两个字。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16118,7 +16141,7 @@
       "hint": "面团里有活着的小东西在“喘气”。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16132,7 +16155,7 @@
       "hint": "想想腌菜的时候出了多少水。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16146,7 +16169,7 @@
       "hint": "冰箱里也有风在吹，风会带走什么？",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16160,7 +16183,7 @@
       "hint": "声音撞到硬硬的东西会“弹”。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16174,7 +16197,7 @@
       "hint": "那团白雾其实是无数小水珠。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16188,7 +16211,7 @@
       "hint": "树的“日记”写在横截面上。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16202,7 +16225,7 @@
       "hint": "要太阳和小水珠一起合作才行。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16216,7 +16239,7 @@
       "hint": "叶子合起来之前，它的基部发生了什么？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16230,7 +16253,7 @@
       "hint": "有露水的那天早上，昨晚下雨了吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16244,7 +16267,7 @@
       "hint": "茎变硬以后，还转得动吗？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16258,7 +16281,7 @@
       "hint": "先数间隔，别数声音。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16266,29 +16289,33 @@
       "id": "q_curated_20261101_27",
       "ageGroup": "6-8",
       "category": "number",
-      "question": "五个小朋友见面，每两个人都握一次手，一共握了几次手？",
-      "answer": "10次",
-      "explanation": "第一个人要和其他4人各握一次，第二个还要和剩下3人握，接着是2次、1次，加起来4+3+2+1=10次。握过的不再重复算。",
-      "hint": "一个人一个人地数，小心别重复。",
+      "question": "五个朋友见面，每两人只握一次手。大家都说自己握了四次，为什么合起来只有十次？",
+      "answer": "每次握手都被两个人算了一遍",
+      "explanation": "五个人各数四次，得到二十次。两个人伸手才握成一次，所以要除以二。",
+      "hint": "一次握手有几个人参与？",
       "difficulty": 2,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "五个小朋友见面，每两个人都握一次手，一共握了几次手？"
+      ]
     },
     {
       "id": "q_curated_20261101_28",
       "ageGroup": "6-8",
       "category": "number",
-      "question": "排队时小明从左数第5个，从右数也是第5个，这一队一共几个人？",
-      "answer": "9个人",
-      "explanation": "从左数第5，说明他左边有4个人；从右数第5，说明右边也有4个人。再加上他自己，4+4+1=9个人。",
-      "hint": "他自己被两边各数了一次。",
+      "question": "小明从队伍左边数排第五，从右边数也排第五。为什么队里没有十个人？",
+      "answer": "小明被算了两次，实际有九人",
+      "explanation": "小明左边四个人，右边四个人，加上中间的他，一共九个人。",
+      "hint": "两次数到第五时指的是谁？",
       "difficulty": 2,
       "reading": "可自主读题",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "排队时小明从左数第5个，从右数也是第5个，这一队一共几个人？"
+      ]
     },
     {
       "id": "q_curated_20261101_29",
@@ -16300,7 +16327,7 @@
       "hint": "先算层数，再想剪口比段数少几个。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16314,7 +16341,7 @@
       "hint": "每只猫嘴里说的都是同一批猫。",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16328,7 +16355,7 @@
       "hint": "鸟最怕的是什么声音？",
       "difficulty": 2,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16412,7 +16439,7 @@
       "hint": "夏天的墙上，会动的小家伙。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16454,7 +16481,7 @@
       "hint": "坐转椅的时候，是椅子在转，还是房子在转？",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16468,7 +16495,7 @@
       "hint": "叶子最怕的两样东西，秋天是不是都少了？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16482,7 +16509,7 @@
       "hint": "屋里的热气遇到冷玻璃，会变成什么？",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16496,7 +16523,7 @@
       "hint": "同一块布，薄的时候亮，叠很多层呢？",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16510,7 +16537,7 @@
       "hint": "摘一朵吹一口气，看看种子怎么飞。",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16524,7 +16551,7 @@
       "hint": "月亮的光其实是从哪里来的？",
       "difficulty": 2,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16566,7 +16593,7 @@
       "hint": "小鸭的脚泡在哪里？",
       "difficulty": 1,
       "reading": "家长陪读",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16602,15 +16629,17 @@
       "id": "q_family_20261223_06",
       "ageGroup": "3-5",
       "category": "life",
-      "question": "小象把梳子装进盒子，盖好盒盖。小兔没打开盒子，也没在场，却一眼就看见了梳子。盒子有什么特别？",
-      "answer": "盒子是透明的",
-      "explanation": "透明的盒子就像一扇关着的玻璃窗，隔着它也能看清里面的东西。",
-      "hint": "想想关着窗户为什么还能看见外面。",
+      "question": "小象把梳子装进盒子，盖好盒盖。小兔后来才到，没打开盒子就从侧面看见了梳子。盒壁没有洞，可能是什么原因？",
+      "answer": "盒壁是透明的",
+      "explanation": "就像隔着关好的玻璃窗也能看见外面，透过透明的盒壁也能看见梳子。",
+      "hint": "想想玻璃窗有什么特点。",
       "difficulty": 1,
       "reading": "家长陪读",
       "status": "active",
       "legacyIds": [],
-      "legacyQuestions": []
+      "legacyQuestions": [
+        "小象把梳子装进盒子，盖好盒盖。小兔没打开盒子，也没在场，却一眼就看见了梳子。盒子有什么特别？"
+      ]
     },
     {
       "id": "q_family_20261223_07",
@@ -16706,7 +16735,7 @@
       "hint": "用三个点表示三声钟响，数数点之间的空隙。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16720,7 +16749,7 @@
       "hint": "两只一起碰，算一次就好。",
       "difficulty": 3,
       "reading": "可自主读题",
-      "status": "active",
+      "status": "disabled",
       "legacyIds": [],
       "legacyQuestions": []
     },
@@ -16776,6 +16805,62 @@
       "hint": "先排除小狗不可能得到的名次。",
       "difficulty": 3,
       "reading": "可自主读题",
+      "status": "active",
+      "legacyIds": [],
+      "legacyQuestions": []
+    },
+    {
+      "id": "q_family_twist_01_01",
+      "ageGroup": "3-5",
+      "category": "number",
+      "question": "小兔有两只鞋，给每只鞋都系了一个蝴蝶结。它一共抓了几只蝴蝶？",
+      "answer": "一只也没抓",
+      "explanation": "蝴蝶结只是鞋带系出来的形状，里面没有真的蝴蝶。",
+      "hint": "看看鞋带能不能飞。",
+      "difficulty": 1,
+      "reading": "家长陪读",
+      "status": "active",
+      "legacyIds": [],
+      "legacyQuestions": []
+    },
+    {
+      "id": "q_family_twist_01_02",
+      "ageGroup": "3-5",
+      "category": "number",
+      "question": "小熊吃了一块饼干，却说自己吃掉了三颗星星。它没上天，怎么做到的？",
+      "answer": "饼干上有三颗星星形状的糖",
+      "explanation": "星星也可以是糖的形状，吃一块饼干就能把上面的三颗糖一起吃掉。",
+      "hint": "想想饼干上可以撒什么。",
+      "difficulty": 1,
+      "reading": "家长陪读",
+      "status": "active",
+      "legacyIds": [],
+      "legacyQuestions": []
+    },
+    {
+      "id": "q_family_twist_01_03",
+      "ageGroup": "3-5",
+      "category": "number",
+      "question": "小猫把两只前爪放在白纸上，抬起来一看，一个爪印也没有。纸没换，为什么？",
+      "answer": "爪子又干又干净",
+      "explanation": "把爪子放上去不一定会留下印子，沾了泥巴才容易印出来。",
+      "hint": "刚洗干净又擦干的爪子是什么样的？",
+      "difficulty": 1,
+      "reading": "家长陪读",
+      "status": "active",
+      "legacyIds": [],
+      "legacyQuestions": []
+    },
+    {
+      "id": "q_family_twist_01_04",
+      "ageGroup": "3-5",
+      "category": "number",
+      "question": "小猪把一个苹果分成四块，全放进同一个袋子里。袋子里有几个苹果那么多？",
+      "answer": "还是一个苹果那么多",
+      "explanation": "切开以后块数变多了，苹果却没有多出来，把四块拼起来还是原来的一个。",
+      "hint": "试着把四块拼回去。",
+      "difficulty": 1,
+      "reading": "家长陪读",
       "status": "active",
       "legacyIds": [],
       "legacyQuestions": []
